@@ -1,0 +1,31 @@
+[PYTHON PATHLIB SUMMARY]
+
+# Path()       = Creates a path object for a file or folder.
+# exists()     = Checks whether a file or folder exists.
+# is_file()    = Checks whether the path points to a file.
+# is_dir()     = Checks whether the path points to a directory.
+# mkdir()      = Creates a new directory.
+# read_text()  = Reads all text content from a file.
+# write_text() = Writes text into a file (overwrites existing content).
+# open()       = Opens a file using a specified mode.
+# rename()     = Renames a file or directory.
+# unlink()     = Deletes a file.
+# rmdir()      = Removes an empty directory.
+# iterdir()    = Lists all contents inside a directory.
+# glob()       = Searches for files matching a pattern.
+# rglob()      = Searches recursively for matching files.
+
+# [FILE INFORMATION]
+
+# name         = Returns the file or folder name.
+# stem         = Returns the file name without its extension.
+# suffix       = Returns the file extension.
+# parent       = Returns the parent directory.
+# absolute()   = Returns the absolute path.
+
+# [FILE MODES]
+
+# "r" = Read
+# "w" = Write (overwrites existing content)
+# "a" = Append (adds content without deleting previous content)
+# "x" = Create (fails if the file already exists)

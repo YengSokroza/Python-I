@@ -65,11 +65,11 @@ def add_numbers(a, b):
     return a + b
 
 
-# try:
-#     print(add_numbers(10, "20"))
+try:
+    print(add_numbers(10, "20"))
 
-# except TypeError:
-#     print("Error: Both values must be numbers.")
+except TypeError:
+    print("Error: Both values must be numbers.")
 
 
 # ========================================
@@ -81,11 +81,11 @@ def convert_age(age):
     return int(age)
 
 
-# try:
-#     print(convert_age("twenty"))
+try:
+    print(convert_age("twenty"))
 
-# except ValueError:
-#     print("Error: Age must be a number.")
+except ValueError:
+    print("Error: Age must be a number.")
 
 
 # ========================================
@@ -119,11 +119,11 @@ student = {
     "age": 20
 }
 
-# try:
-#     print(student["email"])
+try:
+    print(student["email"])
 
-# except KeyError:
-#     print("Error: The key does not exist.")
+except KeyError:
+    print("Error: The key does not exist.")
 
 
 # ========================================
@@ -142,6 +142,7 @@ numbers = [10, 20, 30]
 # 3. Validation techniques 
 # ========================================
 # Validation means checking whether data is acceptable before using it.
+
 # isinstance() checks: manual validation
 # decorators such as @enforce_types: automated validation
 # pydantic, typeguard: validation libraries

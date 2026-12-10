@@ -44,10 +44,9 @@
 # 3. Provide sample values for each shape.
 # 4. Display the calculated areas using `print()`.
 
-# ## 4. Expected Output
+# ## 4. Sample  Output
 
-# 
 # Circle Area: 78.54
 # Rectangle Area: 50
 # Triangle Area: 24
-# 
+

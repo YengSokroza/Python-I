@@ -1,0 +1,16 @@
+[PYTHON FILE HANDLING SUMMARY]
+
+open()      = Opens a file.
+read()      = Reads all content from a file.
+readline()  = Reads one line from a file.
+readlines() = Reads all lines and returns a list.
+write()     = Writes content into a file.
+close()     = Closes an opened file.
+with open() = Opens and automatically closes a file.
+
+[FILE MODES]
+
+"r" = Read
+"w" = Write (overwrites existing content)
+"a" = Append (adds content without deleting previous content)
+"x" = Create (fails if the file already exists)

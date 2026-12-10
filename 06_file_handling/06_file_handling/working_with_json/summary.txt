@@ -1,0 +1,12 @@
+JSON Summary:
+
+- json.load(): Reads JSON data from a file.
+- json.loads(): Converts a JSON string into a Python object.
+- json.dump(): Writes Python data into a JSON file.
+- json.dumps(): Converts Python data into a JSON string.
+
+Remember:
+
+- load() and dump() work with files.
+- loads() and dumps() work with strings.
+- "s" stands for String.
